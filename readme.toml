@@ -30,7 +30,7 @@ content = """
 
 相较 [电路 IA](https://hoa.moe/docs/fresh-spring/ee1011a/) ，电路 IB 的考试难度明显下降不少。大部分题目甚至是直接将往年题原封不动照搬，题型也非常套路化。
 """
-author = { name = "longlin", link = "https://github.com/longlin10086", date = "2023-11" }
+author = { name = "longlin li", link = "https://github.com/longlin10086", date = "2023-11" }
 
 [[sections.items]]
 content = """
@@ -40,6 +40,9 @@ content = """
 如果对暂态电路等还不熟悉的话，建议同时补补上学期的内容。
 """
 author = { name = "Maxwell Jay", link = "https://github.com/MaxwellJay256", date = "2023-12" }
+
+[[sections]]
+title = "学习建议"
 
 [[sections.items]]
 content = """
@@ -52,10 +55,10 @@ content = """
 
 除去考试，电路这门课作为电类的专业基础课，请务必认真对待，否则下学期的数模电将寸步难行。
 """
-author = { name = "longlin", link = "https://github.com/longlin10086", date = "2023-11" }
+author = { name = "longlin li", link = "https://github.com/longlin10086", date = "2023-11" }
 
 [[sections]]
-title = "计算器使用技巧"
+title = "Tips"
 
 [[sections.items]]
 content = """
@@ -66,4 +69,3 @@ content = """
 
 - [使用科学计算器计算复数与相量（提高篇）- 知乎](https://zhuanlan.zhihu.com/p/69167650)
 """
-author = { name = "", link = "", date = "" }
