@@ -23,7 +23,7 @@
 
 相较 [电路 IA](https://hoa.moe/docs/fresh-spring/ee1011a/) ，电路 IB 的考试难度明显下降不少。大部分题目甚至是直接将往年题原封不动照搬，题型也非常套路化。
 
-> 文 / [longlin](https://github.com/longlin10086)，2023-11
+> 文 / [longlin li](https://github.com/longlin10086)，2023-11
 
 <!-- TOML-ITEM: id="item-关于考试-2" -->
 
@@ -34,7 +34,10 @@
 
 > 文 / [Maxwell Jay](https://github.com/MaxwellJay256)，2023-12
 
-<!-- TOML-ITEM: id="item-关于考试-3" -->
+## 学习建议
+<!-- TOML-SECTION: title="学习建议" -->
+
+<!-- TOML-ITEM: id="item-学习建议-1" -->
 
 由于本学期的大部分内容都是基于上学期所学基础知识，因此很多题的解法往往是上学期解法的延申，上学期基础薄弱的同学需要格外留意。
 
@@ -45,12 +48,12 @@
 
 除去考试，电路这门课作为电类的专业基础课，请务必认真对待，否则下学期的数模电将寸步难行。
 
-> 文 / [longlin](https://github.com/longlin10086)，2023-11
+> 文 / [longlin li](https://github.com/longlin10086)，2023-11
 
-## 计算器使用技巧
-<!-- TOML-SECTION: title="计算器使用技巧" -->
+## Tips
+<!-- TOML-SECTION: title="Tips" -->
 
-<!-- TOML-ITEM: id="item-计算器使用技巧-1" has_author="true" -->
+<!-- TOML-ITEM: id="item-Tips-1" -->
 
 有人注意到在均匀传输线章节，计算传输线的某些参数需要求复数的平方根。
 但是在卡西欧 fx-991CN 上直接输入 $\sqrt{2 + 3i}$ 之类的表达式会输出 “数学错误”。
